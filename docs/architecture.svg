@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">DriftWatch Phase 1 architecture</title>
+  <desc id="desc">Synthetic data flows through validation and a training pipeline to produce a baseline model, evaluation metrics and a reference feature profile.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+    <style>
+      .heading{font:700 25px Arial,sans-serif;fill:#0f172a}
+      .sub{font:14px Arial,sans-serif;fill:#475569}
+      .box-title{font:700 17px Arial,sans-serif;fill:#0f172a}
+      .box-sub{font:13px Arial,sans-serif;fill:#334155}
+      .line{stroke:#64748b;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1000" height="560" rx="22" fill="#f8fafc"/>
+  <text x="50" y="55" class="heading">DriftWatch · Phase 1 baseline workflow</text>
+  <text x="50" y="82" class="sub">A reproducible foundation for future data-drift monitoring</text>
+  <rect x="300" y="115" width="400" height="72" rx="12" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="500" y="145" text-anchor="middle" class="box-title">Synthetic customer data</text>
+  <text x="500" y="168" text-anchor="middle" class="box-sub">Deterministic records · no personal data</text>
+  <path d="M500 187 V225" class="line"/>
+  <rect x="300" y="230" width="400" height="72" rx="12" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="500" y="260" text-anchor="middle" class="box-title">Schema &amp; quality validation</text>
+  <text x="500" y="283" text-anchor="middle" class="box-sub">Required columns · data types · nulls · labels</text>
+  <path d="M500 302 V340" class="line"/>
+  <rect x="300" y="345" width="400" height="72" rx="12" fill="#fef3c7" stroke="#fbbf24"/>
+  <text x="500" y="375" text-anchor="middle" class="box-title">Train / test + ML pipeline</text>
+  <text x="500" y="398" text-anchor="middle" class="box-sub">Preprocessing · Random Forest · evaluation</text>
+  <path d="M500 417 V445 H175 V465" class="line"/>
+  <path d="M500 445 V465" class="line"/>
+  <path d="M500 445 H825 V465" class="line"/>
+  <rect x="55" y="470" width="240" height="62" rx="10" fill="#ede9fe" stroke="#a78bfa"/>
+  <text x="175" y="496" text-anchor="middle" class="box-title">Baseline model</text>
+  <text x="175" y="516" text-anchor="middle" class="box-sub">Serialized pipeline</text>
+  <rect x="380" y="470" width="240" height="62" rx="10" fill="#fce7f3" stroke="#f9a8d4"/>
+  <text x="500" y="496" text-anchor="middle" class="box-title">Evaluation metrics</text>
+  <text x="500" y="516" text-anchor="middle" class="box-sub">F1 · precision · recall · ROC-AUC</text>
+  <rect x="705" y="470" width="240" height="62" rx="10" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="825" y="496" text-anchor="middle" class="box-title">Reference profile</text>
+  <text x="825" y="516" text-anchor="middle" class="box-sub">Feature statistics &amp; schema</text>
+</svg>
