@@ -47,3 +47,19 @@ def test_numeric_and_categorical_tests_are_selected():
     report = detect_feature_drift(frame, frame.copy())
     assert report["features"]["monthly_charges"]["test"] == "kolmogorov_smirnov"
     assert report["features"]["contract_type"]["test"] == "chi_square"
+
+
+def test_numeric_feature_with_too_few_valid_values_is_rejected():
+    reference = generate_customers(100)[FEATURES]
+    current = reference.copy()
+    current["monthly_charges"] = None
+    with pytest.raises(ValueError, match="at least two valid values"):
+        detect_feature_drift(reference, current)
+
+
+def test_categorical_feature_with_too_few_valid_values_is_rejected():
+    reference = generate_customers(100)[FEATURES]
+    current = reference.copy()
+    current["contract_type"] = None
+    with pytest.raises(ValueError, match="at least two valid values"):
+        detect_feature_drift(reference, current)
