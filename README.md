@@ -2,7 +2,7 @@
 
 DriftWatch is a lightweight end-to-end project for monitoring a customer-churn model after training. It establishes a reproducible model baseline, compares incoming data with reference data, and reports feature-level drift signals through a CLI, REST API, and dashboard.
 
-## Features delivered
+## Features
 
 ### Phase 1 — ML baseline
 - Deterministic synthetic customer data (no private/customer data).
@@ -24,6 +24,13 @@ DriftWatch is a lightweight end-to-end project for monitoring a customer-churn m
 - Streamlit dashboard with drift status, severity, PSI scores, p-values and feature chart.
 - Synthetic shifted-batch demo for repeatable monitoring.
 - API tests using FastAPI TestClient.
+
+### Phase 4 — Quality and release preparation
+- Edge-case tests for undersized and invalid feature samples.
+- API request validation tests.
+- Model and monitoring card.
+- Release checklist and documented limitations.
+- GitHub Actions workflow for automated test execution.
 
 ## Quick start
 
@@ -90,18 +97,21 @@ driftwatch-ml-model-monitoring/
 └── requirements.txt
 ~~~
 
-## Architecture
+## Architecture and documentation
 
 - [Phase 1 architecture](docs/architecture.md)
 - [Phase 2 drift detection](docs/drift-detection.md)
 - [Phase 3 API and dashboard architecture](docs/phase-3-architecture.svg)
+- [Phase 3 API and dashboard guide](docs/phase-3-api-dashboard.md)
+- [Model and monitoring card](docs/model-card.md)
+- [Phase 4 release checklist](docs/phase-4-release-checklist.md)
 
-## Current status
+## Project status
 
 - [x] Phase 1: baseline model and reference profile
 - [x] Phase 2: statistical drift detection and JSON alert report
 - [x] Phase 3: FastAPI service and Streamlit monitoring dashboard
-- [ ] Phase 4: expanded tests, example outputs and release documentation
+- [x] Phase 4: expanded tests and release documentation
 
 ## Responsible-use note
 
