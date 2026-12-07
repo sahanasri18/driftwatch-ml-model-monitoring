@@ -43,3 +43,8 @@ def test_latest_report_is_available_after_monitoring():
     report_response = client.get("/reports/latest")
     assert report_response.status_code == 200
     assert report_response.json()["total_features_checked"] == 6
+
+
+def test_monitor_endpoint_rejects_too_few_records():
+    response = client.post("/monitor", json={"records": [{"tenure_months": 12}]})
+    assert response.status_code == 422
